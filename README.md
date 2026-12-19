@@ -1,5 +1,7 @@
 # ai-proof-of-work-portfolio
 
+[![CI](https://github.com/nazaa-arch/ai-proof-of-work-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/ai-proof-of-work-portfolio/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Builder portofolio **Proof-of-Work terverifikasi** untuk developer AI (**TypeScript / Next.js + Python**) yang mengonversi repositori GitHub, definisi **MCP Server**, serta **Agent Skill (`SKILL.md`)** menjadi bukti keterampilan terukur lengkap dengan skor dan *digest* kriptografis SHA-256.
 
 ## Fitur Utama
